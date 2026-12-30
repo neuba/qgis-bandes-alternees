@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<plugins>
+  <pyqgis_plugin name="Bandes alternées" version="1.0">
+    <description>Cartes en bandes alternées proportionnelles, à l'échelle choisie</description>
+    <version>1.0</version>
+    <qgis_minimum_version>3.22</qgis_minimum_version>
+    <homepage>https://github.com/neuba/qgis-bandes-alternees</homepage>
+    <file_name>bandes_alternees.zip</file_name>
+    <author_name>Votre nom</author_name>
+    <download_url>https://github.com/neuba/qgis-bandes-alternees/releases/download/v1.0/bandes_alternees.zip</download_url>
+    <experimental>False</experimental>
+    <deprecated>False</deprecated>
+  </pyqgis_plugin>
+</plugins>
