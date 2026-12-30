@@ -2,9 +2,12 @@
 name=Bandes alternées
 qgisMinimumVersion=3.22
 description=Cartes en bandes alternées proportionnelles, à l'échelle choisie
-about=Couvre chaque polygone de bandes répétées dont la largeur est proportionnelle à des pourcentages (utilisation du sol, population, etc.). L'échelle, la feuille et la base (1, 2 ou 4 cm = 100 %) se règlent dans une fenêtre. Les couches et une mise en page avec légende, échelle et nord géographique sont ajoutées au projet.
+about=Couvre chaque polygone de bandes répétées dont la largeur est proportionnelle à des pourcentages (utilisation du sol, population, etc.). L'échelle, la feuille et la largeur des bandes se règlent dans une fenêtre. Les couches et une mise en page avec légende, échelle et nord géographique sont ajoutées au projet.
 version=1.0
 author=Neuba Danho et Assi Kaudhjis Joseph
+homepage=https://github.com/neuba/qgis-bandes-alternees
+repository=https://github.com/neuba/qgis-bandes-alternees
+tracker=https://github.com/neuba/qgis-bandes-alternees/issues
 email=danhofr@gmail.com
 icon=icon.svg
 category=Vector
